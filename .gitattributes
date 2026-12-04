@@ -1,0 +1,9 @@
+# Normalize text files to LF in the repository.
+* text=auto
+
+# Shell scripts must keep LF so they run on Linux/macOS (including CI).
+mvnw text eol=lf
+*.sh text eol=lf
+
+# Windows scripts keep CRLF.
+*.cmd text eol=crlf
